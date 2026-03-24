@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'plus jakarta sans', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FFFEFA;
+}
+.cmn-btn{
+    background-color:#8728FF;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    color:white;
+    box-shadow: 0 10px 32px 0 #8C8C8C;
+    cursor: pointer;
+    margin-right: 20px;
+    transition: 1s;
+}
+
+.cmn-btn:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid #9453e4;
+    
+}
+
+.btn-white{
+    
+    padding: 14px 30px;
+    border: 2px solid #9453e4;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+    margin-right: 20px;
+}
+.heading{
+    margin-bottom:40px;
+    text-align: center;
+}
+.heading h4{
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    color: #6A14DA;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.heading h2{
+    font-size: 30px;
+}
+.card_box{
+    display:flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 30px;
+
+}
+.card{
+    background: white;
+    text-align: center;
+    padding:40px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 1px 2px 2px 3px rgb(229, 232, 235);
+}
+
+#hero{
+    padding-top:100px;
+    background: url('hero-dev-portfolio-resources-main2/assets/Hero-bg.png');
+    background-size: 500px;
+    margin-bottom: 80px;
+    
+}
+#hero-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width:87.5%;
+    margin: 0px auto;
+}
+#hero-content{
+    padding-top: 100px;
+}
+#hero-content h1{
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+#hero-content h1 span{
+    color: #8728FF;
+}
+#hero-content p{
+    font-size: 16px;
+    margin-bottom:30px;
+    color: #BABABA;
+    font-weight: 500;
+    line-height: 25px;
+}
+
+.container{
+    width:87.5%;
+    margin: 0px auto;
+    margin-bottom:100px;
+}
+.card p{
+    margin-bottom:20px;
+}
+.card a{
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.project_card{
+    padding: 40px;
+    background-color: white;
+    border: 1px solid #8728FF;
+    border-radius: 20px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.project_img img{
+    width: 450px;
+    border-radius: 20px;
+}
+
+.project_content h3{
+        font-size: 35px;
+}
+.project_content p {
+    color: #0E0E0E70;
+}
+
+.project_content *{
+    margin-bottom: 20px;
+}
+
+#project{
+    margin-bottom: 30px;
+}   
+
+
+.bandslogo{
+    padding: 30px;
+    box-shadow: 1px 2px 2px 3px rgb(229, 232, 235);
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+.bandslogo:hover{
+    background-color: #FFFEFA;
+    border: 1px solid #8728FF;
+}
+    
+
+.experience_card{
+    display:flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.experi_btn{
+    text-align: center;
+    padding: 30px 0;
+}
+
+
+
+#footer_container{
+    padding: 0 30px;
+    display:flex;
+    gap: 50px;
+    margin-bottom: 30px;
+    
+    box-shadow: 0px 2px 2px linen;
+    
+    
+}
+
+
+.social_logo{
+    display: flex;
+    gap: 20px;
+}
+    
+
+
+
+
